@@ -1,0 +1,76 @@
+2026-03-25T15:14:09.031+08:00  INFO 19872 --- [ai-creator-backend] [nio-8567-exec-2] c.g.a.service.impl.ArticleServiceImpl    : 文章任务已创建, taskId=75354e2880b54e778ac491fd3f06998f, userId=1, style=null
+2026-03-25T15:14:09.047+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.service.ArticleAsyncService        : 阶段1异步任务开始, taskId=75354e2880b54e778ac491fd3f06998f, topic=为什么HashMap扩容为原来的两倍, style=null, 使用多智能体编排=true
+2026-03-25T15:14:09.101+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.service.impl.ArticleServiceImpl    : 文章状态已更新, taskId=75354e2880b54e778ac491fd3f06998f, status=PROCESSING
+2026-03-25T15:14:09.121+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.service.impl.ArticleServiceImpl    : 文章阶段已更新, taskId=75354e2880b54e778ac491fd3f06998f, phase=TITLE_GENERATING
+2026-03-25T15:14:09.122+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.agent.ArticleAgentOrchestrator     : 阶段1（多智能体编排）：开始生成标题方案, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:09.231+08:00  INFO 19872 --- [ai-creator-backend] [nio-8567-exec-1] c.g.a.manager.SseEmitterManager          : SSE 连接已创建, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:09.232+08:00  INFO 19872 --- [ai-creator-backend] [nio-8567-exec-1] c.g.a.controller.ArticleController       : SSE 连接已建立, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:09.290+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.agent.agents.TitleGeneratorAgent   : TitleGeneratorAgent 开始执行: topic=为什么HashMap扩容为原来的两倍, style=null
+2026-03-25T15:14:16.674+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.agent.agents.TitleGeneratorAgent   : TitleGeneratorAgent 执行完成: 生成了 3 个标题方案
+2026-03-25T15:14:16.742+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.agent.ArticleAgentOrchestrator     : 阶段1（多智能体编排）：标题方案生成完成, 数量=3
+2026-03-25T15:14:16.785+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.service.impl.ArticleServiceImpl    : 标题方案已保存, taskId=75354e2880b54e778ac491fd3f06998f, optionsCount=3
+2026-03-25T15:14:16.808+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.service.impl.ArticleServiceImpl    : 文章阶段已更新, taskId=75354e2880b54e778ac491fd3f06998f, phase=TITLE_SELECTING
+2026-03-25T15:14:16.811+08:00  INFO 19872 --- [ai-creator-backend] [article-async-1] c.g.a.service.ArticleAsyncService        : 阶段1异步任务完成, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:29.658+08:00  INFO 19872 --- [ai-creator-backend] [nio-8567-exec-3] c.g.a.service.impl.ArticleServiceImpl    : 用户确认标题, taskId=75354e2880b54e778ac491fd3f06998f, mainTitle=3个致命真相！HashMap扩容×2竟暗藏惊天设计玄机
+2026-03-25T15:14:29.661+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.service.ArticleAsyncService        : 阶段2异步任务开始, taskId=75354e2880b54e778ac491fd3f06998f, 使用多智能体编排=true
+2026-03-25T15:14:29.673+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.agent.ArticleAgentOrchestrator     : 阶段2（多智能体编排）：开始生成大纲, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:29.680+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.a.agents.OutlineGeneratorAgent     : OutlineGeneratorAgent 开始执行: mainTitle=3个致命真相！HashMap扩容×2竟暗藏惊天设计玄机, subTitle=90%程序员都忽略的底层逻辑，一文看透JDK源码深意
+2026-03-25T15:14:49.137+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.a.agents.OutlineGeneratorAgent     : OutlineGeneratorAgent 执行完成: 生成了 6 个章节
+2026-03-25T15:14:49.201+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.agent.ArticleAgentOrchestrator     : 阶段2（多智能体编排）：大纲生成完成, 章节数=6
+2026-03-25T15:14:49.245+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.service.impl.ArticleServiceImpl    : 文章阶段已更新, taskId=75354e2880b54e778ac491fd3f06998f, phase=OUTLINE_EDITING
+2026-03-25T15:14:49.247+08:00  INFO 19872 --- [ai-creator-backend] [article-async-2] c.g.a.service.ArticleAsyncService        : 阶段2异步任务完成, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:58.124+08:00  INFO 19872 --- [ai-creator-backend] [nio-8567-exec-7] c.g.a.service.impl.ArticleServiceImpl    : 用户确认大纲, taskId=75354e2880b54e778ac491fd3f06998f, sectionsCount=6
+2026-03-25T15:14:58.127+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.service.ArticleAsyncService        : 阶段3异步任务开始, taskId=75354e2880b54e778ac491fd3f06998f, 使用多智能体编排=true
+2026-03-25T15:14:58.136+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.ArticleAgentOrchestrator     : 阶段3（多智能体编排）：开始生成正文+配图, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:14:58.165+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.a.agents.ContentGeneratorAgent     : ContentGeneratorAgent 开始执行: mainTitle=3个致命真相！HashMap扩容×2竟暗藏惊天设计玄机
+2026-03-25T15:15:49.369+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.a.agents.ContentGeneratorAgent     : ContentGeneratorAgent 执行完成: 正文长度=3405
+2026-03-25T15:15:49.394+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ImageAnalyzerAgent    : ImageAnalyzerAgent 开始执行: mainTitle=3个致命真相！HashMap扩容×2竟暗藏惊天设计玄机, enabledMethods=[MERMAID, ICONIFY, EMOJI_PACK]
+2026-03-25T15:17:34.341+08:00  WARN 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ImageAnalyzerAgent    : 配图需求不符合限制被过滤, position=1, imageSource=NANO_BANANA, enabledMethods=[MERMAID, ICONIFY, EMOJI_PACK]
+2026-03-25T15:17:34.343+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ImageAnalyzerAgent    : 配图需求已替换为允许的方式, position=1, fallback=MERMAID
+2026-03-25T15:17:34.343+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ImageAnalyzerAgent    : ImageAnalyzerAgent 执行完成: 配图需求数量=6, 验证后数量=6, 已在正文中插入占位符
+2026-03-25T15:17:34.393+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.a.parallel.ParallelImageGenerator  : ParallelImageGenerator 开始执行: 配图需求数量=6
+2026-03-25T15:17:34.395+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.a.parallel.ParallelImageGenerator  : 配图需求按类型分组: {ICONIFY=1, MERMAID=5}
+2026-03-25T15:17:34.400+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-2] c.g.a.a.parallel.ParallelImageGenerator  : 开始处理 ICONIFY 类型的图片，数量: 1
+2026-03-25T15:17:34.403+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 开始处理 MERMAID 类型的图片，数量: 5
+2026-03-25T15:17:34.510+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.MermaidService             : Mermaid CLI 不可用: IOException: Cannot run program "mmdc.cmd": CreateProcess error=2, 系统找不到指定的文件。
+2026-03-25T15:17:34.511+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.ImageServiceStrategy       : 图片服务不可用: MERMAID, 尝试降级
+2026-03-25T15:17:34.516+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 图片生成成功: imageSource=MERMAID, position=1
+2026-03-25T15:17:34.528+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.MermaidService             : Mermaid CLI 不可用: IOException: Cannot run program "mmdc.cmd": CreateProcess error=2, 系统找不到指定的文件。
+2026-03-25T15:17:34.528+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.ImageServiceStrategy       : 图片服务不可用: MERMAID, 尝试降级
+2026-03-25T15:17:34.530+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 图片生成成功: imageSource=MERMAID, position=2
+2026-03-25T15:17:34.540+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.MermaidService             : Mermaid CLI 不可用: IOException: Cannot run program "mmdc.cmd": CreateProcess error=2, 系统找不到指定的文件。
+2026-03-25T15:17:34.541+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.ImageServiceStrategy       : 图片服务不可用: MERMAID, 尝试降级
+2026-03-25T15:17:34.542+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 图片生成成功: imageSource=MERMAID, position=3
+2026-03-25T15:17:34.552+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.MermaidService             : Mermaid CLI 不可用: IOException: Cannot run program "mmdc.cmd": CreateProcess error=2, 系统找不到指定的文件。
+2026-03-25T15:17:34.553+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.ImageServiceStrategy       : 图片服务不可用: MERMAID, 尝试降级
+2026-03-25T15:17:34.556+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 图片生成成功: imageSource=MERMAID, position=4
+2026-03-25T15:17:34.569+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.MermaidService             : Mermaid CLI 不可用: IOException: Cannot run program "mmdc.cmd": CreateProcess error=2, 系统找不到指定的文件。
+2026-03-25T15:17:34.569+08:00  WARN 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.service.ImageServiceStrategy       : 图片服务不可用: MERMAID, 尝试降级
+2026-03-25T15:17:34.570+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 图片生成成功: imageSource=MERMAID, position=5
+2026-03-25T15:17:34.571+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-3] c.g.a.a.parallel.ParallelImageGenerator  : 完成处理 MERMAID 类型的图片
+2026-03-25T15:17:35.481+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-2] c.g.a.service.IconifyService             : Iconify 图标检索成功: check circle -> material-symbols:check-circle
+2026-03-25T15:17:36.794+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-2] c.g.aicreatebackend.service.CosService   : 字节数据上传成功, size=350 bytes, url=https://ai-creator-backend-1370356098.cos.ap-guangzhou.myqcloud.com/iconify/06e6ceaa-0cb3-4b36-8bb8-f7f0f7647f68.png
+2026-03-25T15:17:36.795+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-2] c.g.a.service.ImageServiceStrategy       : 图片获取并上传成功, method=ICONIFY, cosUrl=https://ai-creator-backend-1370356098.cos.ap-guangzhou.myqcloud.com/iconify/06e6ceaa-0cb3-4b36-8bb8-f7f0f7647f68.png
+2026-03-25T15:17:36.799+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-2] c.g.a.a.parallel.ParallelImageGenerator  : 图片生成成功: imageSource=ICONIFY, position=6
+2026-03-25T15:17:36.800+08:00  INFO 19872 --- [ai-creator-backend] [onPool-worker-2] c.g.a.a.parallel.ParallelImageGenerator  : 完成处理 ICONIFY 类型的图片
+2026-03-25T15:17:36.802+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.a.parallel.ParallelImageGenerator  : ParallelImageGenerator 执行完成: 成功生成 6 张图片
+2026-03-25T15:17:36.865+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : ContentMergerAgent 开始执行: 正文长度=3565, 图片数量=6
+2026-03-25T15:17:36.866+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 处理图片: position=1, placeholderId=, url=https://picsum.photos/800/600?random=1
+2026-03-25T15:17:36.866+08:00  WARN 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 图片 position=1 的 placeholderId 为空
+2026-03-25T15:17:36.866+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 处理图片: position=2, placeholderId={{IMAGE_PLACEHOLDER_1}}, url=https://picsum.photos/800/600?random=2
+2026-03-25T15:17:36.869+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 成功替换占位符: {{IMAGE_PLACEHOLDER_1}} -> ![section](https://picsum.photos/800/600?random=2)
+2026-03-25T15:17:36.870+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 处理图片: position=3, placeholderId={{IMAGE_PLACEHOLDER_2}}, url=https://picsum.photos/800/600?random=3
+2026-03-25T15:17:36.870+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 成功替换占位符: {{IMAGE_PLACEHOLDER_2}} -> ![section](https://picsum.photos/800/600?random=3)
+2026-03-25T15:17:36.870+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 处理图片: position=4, placeholderId={{IMAGE_PLACEHOLDER_3}}, url=https://picsum.photos/800/600?random=4
+2026-03-25T15:17:36.871+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 成功替换占位符: {{IMAGE_PLACEHOLDER_3}} -> ![section](https://picsum.photos/800/600?random=4)
+2026-03-25T15:17:36.871+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 处理图片: position=5, placeholderId={{IMAGE_PLACEHOLDER_4}}, url=https://picsum.photos/800/600?random=5
+2026-03-25T15:17:36.873+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 成功替换占位符: {{IMAGE_PLACEHOLDER_4}} -> ![section](https://picsum.photos/800/600?random=5)
+2026-03-25T15:17:36.873+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 处理图片: position=6, placeholderId={{ICON_PLACEHOLDER_1}}, url=https://ai-creator-backend-1370356098.cos.ap-guangzhou.myqcloud.com/iconify/06e6ceaa-0cb3-4b36-8bb8-f7f0f7647f68.png
+2026-03-25T15:17:36.874+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : 成功替换占位符: {{ICON_PLACEHOLDER_1}} -> ![inline](https://ai-creator-backend-1370356098.co
+2026-03-25T15:17:36.874+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.agents.ContentMergerAgent    : ContentMergerAgent 执行完成: 完整内容长度=3778
+2026-03-25T15:17:36.954+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.agent.ArticleAgentOrchestrator     : 阶段3（多智能体编排）：正文+配图生成完成, 正文长度=3565, 图片数=6
+2026-03-25T15:17:36.993+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.service.impl.ArticleServiceImpl    : 文章保存成功, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:17:37.024+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.service.impl.ArticleServiceImpl    : 文章状态已更新, taskId=75354e2880b54e778ac491fd3f06998f, status=COMPLETED
+2026-03-25T15:17:37.035+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.manager.SseEmitterManager          : SSE 连接已完成, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:17:37.035+08:00  INFO 19872 --- [ai-creator-backend] [article-async-3] c.g.a.service.ArticleAsyncService        : 阶段3异步任务完成, taskId=75354e2880b54e778ac491fd3f06998f
+2026-03-25T15:17:37.085+08:00  INFO 19872 --- [ai-creator-backend] [nio-8567-exec-5] c.g.a.manager.SseEmitterManager          : SSE 连接完成, taskId=75354e2880b54e778ac491fd3f06998f

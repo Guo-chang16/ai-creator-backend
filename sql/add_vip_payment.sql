@@ -1,13 +1,8 @@
 -- 添加会员和支付功能
--- @author <a href="https://codefather.cn">编程导航学习圈</a>
 
 use ai_passage_creator;
 
--- 1. 扩展 user 表，添加会员相关字段
-ALTER TABLE user 
-ADD COLUMN vipTime DATETIME NULL COMMENT '成为会员时间';
-
--- 2. 创建支付记录表
+-- 创建支付记录表
 CREATE TABLE IF NOT EXISTS payment_record (
     id BIGINT AUTO_INCREMENT PRIMARY KEY COMMENT '主键',
     userId BIGINT NOT NULL COMMENT '用户ID',

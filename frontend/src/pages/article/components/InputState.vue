@@ -3,7 +3,7 @@
     <div class="input-card">
       <div class="input-header">
         <h1 class="input-title">创作新文章</h1>
-        <p class="input-subtitle">输入选题，AI 帮你生成爆款文章</p>
+        <p class="input-subtitle">输入选题，AI 帮你生成优质文章</p>
       </div>
 
       <div class="input-area">

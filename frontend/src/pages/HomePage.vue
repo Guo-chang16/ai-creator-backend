@@ -67,7 +67,7 @@ const features = [
   {
     icon: FileTextOutlined,
     title: '智能生成标题',
-    description: 'AI 自动分析选题，生成吸引眼球的爆款标题',
+    description: 'AI 自动分析选题，生成吸引眼球的优质标题',
     color: '#22C55E'
   },
   {
@@ -117,7 +117,7 @@ onMounted(() => {
           <ThunderboltOutlined />
           <span>AI 驱动的内容创作平台</span>
         </div>
-        <h1 class="hero-title">AI 爆款文章创作器</h1>
+        <h1 class="hero-title">CSDN 创作工坊</h1>
         <p class="hero-subtitle">让每个人都能写出 10万+ 文章</p>
 
         <!-- 核心输入框 -->

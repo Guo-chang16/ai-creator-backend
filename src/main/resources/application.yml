@@ -1,55 +1,60 @@
 spring:
   application:
-    name: ai-passage-creator
+    name: ai-creator-backend
   profiles:
     active: local
-  # session 配置
   session:
     store-type: redis
-    # session 30 天过期
     timeout: 2592000
-  # MySQL 数据库配置
+
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/ai_passage_creator
+    url: jdbc:mysql://localhost:3306/ai_creator_backend
     username: root
     password: 123456
-  # Redis 配置
+
   data:
     redis:
       host: localhost
       port: 6379
       database: 0
       password:
+
 mybatis-flex:
   configuration:
     map-underscore-to-camel-case: false
+
 server:
   port: 8567
   servlet:
     context-path: /api
-    # cookie 30 天过期
     session:
       cookie:
         max-age: 2592000
-# springdoc-openapi 配置
+
 springdoc:
   group-configs:
     - group: 'default'
       paths-to-match: '/**'
-      packages-to-scan: com.yupi.template.controller
-# knife4j 接口文档配置
+      packages-to-scan: com.guochang.aicreatebackend.controller
+
 knife4j:
   enable: true
   setting:
     language: zh_cn
-# 文章智能体配置
+
 article:
   agent:
     orchestrator:
-      # 是否启用多智能体编排模式（支持配图并行生成）
-      # true: 使用 Spring AI Alibaba 多智能体编排
-      # false: 使用原有的 ArticleAgentService
       enabled: true
-    # Agent 最大迭代次数
     max-iterations: 10
+
+# Mermaid 图表生成配置
+# 使用 npx 方式（推荐，无需全局安装）：cli-command: npx -y @mermaid-js/mermaid-cli
+# 使用全局安装方式：cli-command: mmdc
+mermaid:
+  cli-command: npx -y @mermaid-js/mermaid-cli
+  background-color: transparent
+  output-format: svg
+  width: 800
+  timeout: 60000

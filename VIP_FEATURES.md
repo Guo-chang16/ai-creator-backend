@@ -79,7 +79,7 @@
 - **支付跳转**：Stripe Hosted Page
 
 ### 数据库
-- **user 表**：`isVip`、`vipTime`、`userRole`
+- **user 表**：`userRole`、`quota`
 - **payment_record 表**：支付记录、退款记录
 
 ## 代码位置

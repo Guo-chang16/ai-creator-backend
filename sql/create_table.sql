@@ -1,5 +1,4 @@
 # 数据库初始化（基础表结构）
-# @author <a href="https://codefather.cn">编程导航学习圈</a>
 # 注意：此文件只包含基础表结构，其他字段由增量 SQL 文件添加
 
 -- 设置字符集（解决中文乱码问题）
@@ -7,12 +6,12 @@ SET NAMES utf8mb4;
 SET CHARACTER SET utf8mb4;
 
 -- 创建库
-create database if not exists ai_passage_creator CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+create database if not exists ai_creator_backend CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 -- 切换库
-use ai_passage_creator;
+use ai_creator_backend;
 
--- 用户表（基础字段，quota 和 vipTime 由增量脚本添加）
+-- 用户表（基础字段，quota 由增量脚本添加）
 create table if not exists user
 (
     id           bigint auto_increment comment 'id' primary key,
