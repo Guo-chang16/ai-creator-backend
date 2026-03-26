@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.yupi</groupId>
-    <artifactId>ai-creator-backend</artifactId>
+    <artifactId>csdn-creator-backend</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>ai-creator-backend</name>
     <description>CSDN 创作工坊</description>
